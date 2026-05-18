@@ -1,0 +1,23 @@
+all:
+  hosts:
+    clickhouse:
+      ansible_host: 62.84.112.45
+
+    vector:
+      ansible_host: 111.88.246.59
+
+    lighthouse:
+      ansible_host: 62.84.117.250
+
+  children:
+    clickhouse_group:
+      hosts:
+        clickhouse:
+
+    vector_group:
+      hosts:
+        vector:
+
+    lighthouse_group:
+      hosts:
+        lighthouse:

@@ -1,0 +1,12 @@
+---
+- hosts: clickhouse_group
+  roles:
+    - clickhouse
+
+- hosts: vector_group
+  roles:
+    - vector-role
+
+- hosts: lighthouse_group
+  roles:
+    - lighthouse-role
